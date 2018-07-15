@@ -16,8 +16,7 @@ Jede Componente, die du verwenden willst, musst du zuvor importieren:
 
 Ein simples Beispiel eines Popups findest du hier:
 
-```
-!javascript
+```javascript
 'use strict';
 
 // Binde KUI ein...
